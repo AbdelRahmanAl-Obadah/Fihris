@@ -26,7 +26,7 @@ function db(): PDO
     if ($pdo instanceof PDO) {
         return $pdo;
     }
-    $file = dirname(__DIR__) . '/config.php';
+    $file = __DIR__ . '/config.php';
     if (!is_file($file)) {
         throw new RuntimeException('Missing database configuration.');
     }
